@@ -1,0 +1,16 @@
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.csproj.AssemblyReference.cache
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.csproj.CoreCompileInputs.cache
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\bin\Debug\Clase3.exe.config
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\bin\Debug\Clase3.exe
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\bin\Debug\Clase3.pdb
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.exe
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.pdb
+C:\Users\SALON 206\Desktop\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.exe.config
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\bin\Debug\Clase3.exe.config
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\bin\Debug\Clase3.exe
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\bin\Debug\Clase3.pdb
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.csproj.AssemblyReference.cache
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.exe.config
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.csproj.CoreCompileInputs.cache
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.exe
+C:\Politecnico\Semestre_tres\Aplicaciones_uno\Aplicaciones\Clase3\Clase3\obj\Debug\Clase3.pdb
